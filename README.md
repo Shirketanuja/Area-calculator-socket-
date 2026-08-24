@@ -4,6 +4,8 @@ Area Calculator using Node.js Socket Programming
 This project demonstrates TCP socket programming using Node.js.
 
 ## Files
+-server.js
+-client.js
 - Screen Recording - Project demonstration
 
 ## Input
